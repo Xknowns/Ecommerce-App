@@ -1,0 +1,4 @@
+### GET request to getHello
+GET http://localhost:4004/api/products
+
+###

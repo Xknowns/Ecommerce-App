@@ -1,0 +1,12 @@
+insert into PRODUCT (ID, NAME, DESCRIPTION, CATEGORY, PRICE) values (RANDOM_UUID(), 'Lamb - Pieces, Diced', 'Fresh diced lamb cuts ready for slow cooking or stews.', 'Meat', 149.99);
+insert into PRODUCT (ID, NAME, DESCRIPTION, CATEGORY, PRICE) values (RANDOM_UUID(), 'Lemon Grass', 'Aromatic fresh lemongrass stalks for soups and curries.', 'Produce', 24.50);
+insert into PRODUCT (ID, NAME, DESCRIPTION, CATEGORY, PRICE) values (RANDOM_UUID(), 'Tart Shells - Sweet, 4', 'Crisp ready-to-fill sweet pastry tart shells.', 'Bakery', 45.00);
+insert into PRODUCT (ID, NAME, DESCRIPTION, CATEGORY, PRICE) values (RANDOM_UUID(), 'Jam - Apricot', 'Rich orchard apricot preserve made with real fruit.', 'Pantry', 38.75);
+insert into PRODUCT (ID, NAME, DESCRIPTION, CATEGORY, PRICE) values (RANDOM_UUID(), 'Godiva White Chocolate', 'Smooth Belgian white chocolate bar.', 'Confectionery', 89.99);
+insert into PRODUCT (ID, NAME, DESCRIPTION, CATEGORY, PRICE) values (RANDOM_UUID(), 'Wine - White, Gewurtzraminer', 'Aromatic white wine with floral and lychee notes.', 'Beverages', 185.00);
+insert into PRODUCT (ID, NAME, DESCRIPTION, CATEGORY, PRICE) values (RANDOM_UUID(), 'Pork - Bacon Cooked Slcd', 'Pre-cooked crispy streaky pork bacon slices.', 'Meat', 64.90);
+insert into PRODUCT (ID, NAME, DESCRIPTION, CATEGORY, PRICE) values (RANDOM_UUID(), 'Beer - Sleemans Honey Brown', 'Smooth amber lager brewed with a hint of honey.', 'Beverages', 110.00);
+insert into PRODUCT (ID, NAME, DESCRIPTION, CATEGORY, PRICE) values (RANDOM_UUID(), 'Clam Nectar', 'Savory clam juice ideal for seafood chowders and sauces.', 'Seafood', 42.25);
+insert into PRODUCT (ID, NAME, DESCRIPTION, CATEGORY, PRICE) values (RANDOM_UUID(), 'Goldschlager', 'Cinnamon schnapps liqueur with edible gold flakes.', 'Beverages', 320.00);
+insert into PRODUCT (ID, NAME, DESCRIPTION, CATEGORY, PRICE) values (RANDOM_UUID(), 'Pork - Butt, Boneless', 'Tender boneless pork shoulder roast.', 'Meat', 135.50);
+insert into PRODUCT (ID, NAME, DESCRIPTION, CATEGORY, PRICE) values (RANDOM_UUID(), 'Onions - Spanish', 'Large mild yellow Spanish onions for everyday cooking.', 'Produce', 29.99);
